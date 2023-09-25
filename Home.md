@@ -1,4 +1,4 @@
-## Contents:
+# Contents
 
 [How to submit fixes](../../Steam-Superheater/wiki/How-to-submit-fixes)
 
