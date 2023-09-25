@@ -26,7 +26,7 @@ Now fill the fields on the right:
 - Files to backup: Same, but original files won't be deleted
 - Run after install: Path to the file that will be run after the fix is installed. Example: 'install.bat'
 - Dependencies: List of fixes that are required for the current fix. Selected them from the `Available fixes` list.
-- Description: Description of the fix. Lines starting with `http` will be parsed as URLs. Lines starting and ending with `*` will be bold.
+- Description: Description of the fix. Lines starting with `http` will be parsed as URLs. Lines starting and ending with `**` will be bold.
 
 Press `Upload fix`
 
