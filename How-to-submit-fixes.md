@@ -19,7 +19,7 @@ Now fill the fields on the right:
 - Variants: list of fix's variants separated by `;`. Fix variant can be selected from a drop down menu while installing the fix. In the archive each variant should be placed in a subfolder with the same name, and only the contents of the selected variant's subfolder will be unpacked when installing the fix. Example: `1920x1080;2560x1080`
 - Config file: Path to the configuration file or exe. Example: `scripts\config.ini'
 - Files to delete: List of files separated by ; that will be backed up and deleted before the fix is installed. Example: `file.txt;bin\file.exe'
-- Files to backup: Same, but original files won't be deleted. Only add files that are not replaced by the fix. Files that will be replaced are backed up regardless.
+- Files to backup: Same, but original files won't be deleted. Only add files that are not replaced by the fix and the are not in the `Files to delete` field. Files that will be replaced or deleted are backed up automatically.
 - Run after install: Path to the file that will be run after the fix is installed. Example: 'install.bat'
 - Dependencies: List of fixes that are required for the current fix. Select them from the `Available fixes` list.
 - Description: Description of the fix. Lines starting with `http` will be parsed as URLs. Lines starting and ending with `*` will be bold.
