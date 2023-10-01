@@ -14,6 +14,9 @@
 
 **A:** No, it gets a list of installed games from `.acf files` located in the Steam libraries without using Steam account info. Moreover,  it doesn't even require admin rights to work.
 
+**Q:** Does it collect and share any sensitive information with anyone?
+**A:** It sends crash logs which include your OS version, Superheater version and exception stack trace to my ftp for further investigation. Nothing else it collected or shared.
+
 **Q:** Why should we trust you to not put malware inside the app or fixes?
 
 **A:** Everything, including app's source code and fixes archives, is open and can be reviewed. Each fix can also be run though tools like VirusTotal before installing.
