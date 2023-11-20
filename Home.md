@@ -4,6 +4,6 @@
 
 [FAQ](../../Steam-Superheater/wiki/FAQ)
 
-[FAQ](../../Steam-Superheater/wiki/Useful-links)
+[Useful links](../../Steam-Superheater/wiki/Useful-links)
 
 
