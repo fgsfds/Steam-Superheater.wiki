@@ -4,6 +4,6 @@
 
 [FAQ](../../Steam-Superheater/wiki/FAQ)
 
-[Useful links](../../Steam-Superheater/wiki/Useful-links)
+[Deck install guide](../../Steam-Superheater/wiki/Deck-install-guide)
 
 
