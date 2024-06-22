@@ -4,7 +4,7 @@ Go to `Editor`, press `Update list`, select a game from the drop down menu and p
 
 ...or select existing game from the list on the left and press `Add new fix` button
 
-![image](https://github.com/fgsfds/Steam-Superheater/assets/4870330/65e040de-9925-4c41-90f2-709919904d7e)
+![image](https://github.com/fgsfds/Steam-Superheater/assets/4870330/af00d0ad-d0c7-48b7-89ce-2bc7fe32520a)
 
 This will create a new `Fix`
 
@@ -25,6 +25,12 @@ Now fill the fields on the right:
 - Noted: developer notes. Only visible in the edtior.
 - Dependencies: List of fixes that are required for the current fix. Select them from the `Available fixes` list.
 - Description: Description of the fix. Lines starting with `http` will be parsed as URLs. Lines starting and ending with `*` will be bold.
+
+Press `Test fix...`
+
+![image](https://github.com/fgsfds/Steam-Superheater/assets/4870330/008a0d6d-b41a-47c1-8ddb-184f6785b967)
+
+This will open the main tab with the new fix where you'll be able to test it
 
 Press `Upload fix`
 
