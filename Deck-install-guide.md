@@ -30,7 +30,7 @@
 
 - Click `Add Selected Program`
 
-![Screenshot_20240622_121448](https://github.com/fgsfds/Steam-Superheater/assets/4870330/da887289-2e11-4151-b4de-782fbdf5c7fe)
+![image](https://github.com/fgsfds/Steam-Superheater/assets/4870330/e0b88440-2d01-4b9a-8dd0-66cb96a0351f)
 
 - Return to the Gaming Mode
 
