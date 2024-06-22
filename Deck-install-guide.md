@@ -18,7 +18,7 @@
 
 - Open `Add a Non-Steam Game...`
 
-![Screenshot_20240622_121338](https://github.com/fgsfds/Steam-Superheater/assets/4870330/e619831f-bf22-49cd-90ec-1950ce44b412)
+![image](https://github.com/fgsfds/Steam-Superheater/assets/4870330/97fea107-df6e-49ef-8684-4bcc0fba5756)
 
 - Click `Browse...`
 
@@ -26,7 +26,7 @@
 
 - Go to the folder where you unpacked the archive and select `Superheater`
 
-![Screenshot_20240622_121434](https://github.com/fgsfds/Steam-Superheater/assets/4870330/a3ad927c-4b93-4fd2-a342-b02b00d63054)
+![image](https://github.com/fgsfds/Steam-Superheater/assets/4870330/df8af826-5953-4e42-89a0-a0733c864bec)
 
 - Click `Add Selected Program`
 
