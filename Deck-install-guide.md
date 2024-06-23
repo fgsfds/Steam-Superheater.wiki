@@ -12,6 +12,8 @@
 
 ![Screenshot_20240622_121200](https://github.com/fgsfds/Steam-Superheater/assets/4870330/3bc34c97-bee7-4361-8829-5abb001976b3)
 
+- Run Superheater once and close it
+
 - Open desktop version of Steam
 
 ![Screenshot_20240622_121327](https://github.com/fgsfds/Steam-Superheater/assets/4870330/994a35a6-f5d1-4ace-8518-eca0465f18e8)
