@@ -66,6 +66,6 @@
 
 This will allow you to scroll lists with gestures.
 
-That's it, not you can use Superheater on Deck.
+That's it, now you can use Superheater on Deck.
 
 
