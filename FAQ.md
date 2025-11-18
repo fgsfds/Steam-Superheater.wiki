@@ -8,7 +8,7 @@
 
 **Q:** What fixes are currently available?
 
-**A:** Current fixes can be seen here: https://superheater.fgsfds.link/
+**A:** Current fixes can be seen here: https://github.com/fgsfds/Steam-Superheater/blob/master/db/fixes.md
 
 **Q:** Does it need access to my Steam account and/or Steam credentials
 
